@@ -11,7 +11,11 @@ def download_data(ticker:str) -> pd.DataFrame:
 
     df = yf.download(
         tickers = ticker,
-        multi_level_index = False
+        multi_level_index = False,
+        period='1y'
     ).reset_index()
 
     return df
+
+
+
